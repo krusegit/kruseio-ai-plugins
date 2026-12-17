@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kruseio": {
+      "type": "http",
+      "url": "https://kruseio.com/mcp"
+    }
+  }
+}
