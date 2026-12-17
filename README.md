@@ -75,8 +75,8 @@ only to arrange the consultation or assess the application. See the
 
 ## Support
 
-Questions about the plugin or the server: open an issue in this repository or get in touch through
-[kruseio.com/consultation](https://kruseio.com/consultation).
+Questions about the plugin or the server: email [support@kruseio.com](mailto:support@kruseio.com) or
+open an issue in this repository.
 
 ## License
 

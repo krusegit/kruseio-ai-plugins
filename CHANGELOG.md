@@ -7,6 +7,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-17
+
+### Changed
+
+- Support contact is now support@kruseio.com (README, plugin and marketplace metadata).
+
 ## [1.0.0] - 2026-12-17
 
 ### Added
@@ -16,5 +22,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   authentication) with the tools `list_services`, `check_availability`, `request_consultation` and
   `apply_for_position`.
 
-[Unreleased]: https://github.com/krusegit/kruseio-claude-plugin/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/krusegit/kruseio-claude-plugin/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/krusegit/kruseio-claude-plugin/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/krusegit/kruseio-claude-plugin/releases/tag/v1.0.0

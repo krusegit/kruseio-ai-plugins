@@ -1,17 +1,26 @@
 {
   "name": "kruseio",
   "displayName": "Kruseio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Browse Kruseio's software consulting services, check consultation availability and request a free one-hour consultation with Ragnar Kruse, through the remote MCP server at https://kruseio.com/mcp.",
   "author": {
     "name": "Ragnar Kruse",
+    "email": "support@kruseio.com",
     "url": "https://kruseio.com"
   },
   "homepage": "https://kruseio.com/ai-assistants",
   "repository": "https://github.com/krusegit/kruseio-claude-plugin",
   "license": "MIT",
-  "keywords": ["kruseio", "consulting", "consultation", "booking", "scheduling", "software", "mcp"],
+  "keywords": [
+    "kruseio",
+    "consulting",
+    "consultation",
+    "booking",
+    "scheduling",
+    "software",
+    "mcp"
+  ],
   "documentationUrl": "https://kruseio.com/ai-assistants",
-  "supportUrl": "https://kruseio.com/consultation",
+  "supportUrl": "mailto:support@kruseio.com",
   "privacyPolicyUrl": "https://kruseio.com/privacy#ai-assistants"
 }

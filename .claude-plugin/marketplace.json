@@ -3,6 +3,7 @@
   "description": "Kruseio's Claude Code marketplace: the plugin that connects Claude to Ragnar Kruse's remote MCP server at kruseio.com.",
   "owner": {
     "name": "Ragnar Kruse",
+    "email": "support@kruseio.com",
     "url": "https://kruseio.com"
   },
   "plugins": [
@@ -10,9 +11,15 @@
       "name": "kruseio",
       "source": "./kruseio",
       "description": "Browse Kruseio's software consulting services, check consultation availability and request a free one-hour consultation with Ragnar Kruse.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "productivity",
-      "tags": ["consulting", "booking", "scheduling", "mcp", "faroe-islands"]
+      "tags": [
+        "consulting",
+        "booking",
+        "scheduling",
+        "mcp",
+        "faroe-islands"
+      ]
     }
   ]
 }
