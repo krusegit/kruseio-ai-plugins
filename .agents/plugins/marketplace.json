@@ -1,0 +1,20 @@
+{
+  "name": "kruseio",
+  "interface": {
+    "displayName": "Kruseio"
+  },
+  "plugins": [
+    {
+      "name": "kruseio",
+      "source": {
+        "source": "local",
+        "path": "./kruseio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

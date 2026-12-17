@@ -7,6 +7,22 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-17
+
+### Added
+
+- Codex marketplace (`.agents/plugins/marketplace.json`) and a portable
+  [Agent Plugins](https://agent-plugins.org) 1.0.0 manifest for the plugin (`kruseio/plugin.json`,
+  `kruseio/mcp.json`), used by Codex and GitHub Copilot CLI.
+- Gemini CLI extension manifest (`gemini-extension.json`).
+- Antigravity plugin manifest (`.antigravity-plugin/plugin.json`, `mcp_config.json`).
+- README install instructions for Claude Code, Codex, GitHub Copilot CLI, Gemini CLI and Antigravity.
+
+### Changed
+
+- The repository is now `krusegit/kruseio-ai-plugins`, since it serves more clients than Claude Code.
+  Links to earlier releases point to the new repository.
+
 ## [1.0.1] - 2026-12-17
 
 ### Changed
@@ -22,6 +38,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   authentication) with the tools `list_services`, `check_availability`, `request_consultation` and
   `apply_for_position`.
 
-[Unreleased]: https://github.com/krusegit/kruseio-claude-plugin/compare/v1.0.1...HEAD
-[1.0.1]: https://github.com/krusegit/kruseio-claude-plugin/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/krusegit/kruseio-claude-plugin/releases/tag/v1.0.0
+[Unreleased]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.0.1...v1.1.0
+[1.0.1]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/krusegit/kruseio-ai-plugins/releases/tag/v1.0.0

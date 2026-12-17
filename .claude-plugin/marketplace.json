@@ -1,6 +1,6 @@
 {
   "name": "kruseio",
-  "description": "Kruseio's Claude Code marketplace: the plugin that connects Claude to Ragnar Kruse's remote MCP server at kruseio.com.",
+  "description": "Kruseio's plugin marketplace: the plugin that connects Claude Code and other AI coding agents to Ragnar Kruse's remote MCP server at kruseio.com.",
   "owner": {
     "name": "Ragnar Kruse",
     "email": "support@kruseio.com",
@@ -11,7 +11,7 @@
       "name": "kruseio",
       "source": "./kruseio",
       "description": "Browse Kruseio's software consulting services, check consultation availability and request a free one-hour consultation with Ragnar Kruse.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "category": "productivity",
       "tags": [
         "consulting",

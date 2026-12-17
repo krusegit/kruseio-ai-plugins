@@ -1,13 +1,13 @@
-# Kruseio plugin for Claude Code
+# Kruseio plugin for AI coding agents
 
-This plugin connects [Claude Code](https://code.claude.com) to the public MCP server of
-[Kruseio](https://kruseio.com), the independent software consultancy of Ragnar Kruse in the Faroe
-Islands. Once you install it, Claude can show you the services Kruseio offers, find a free slot for a
-free one-hour consultation and send a booking request on your behalf.
+This plugin connects Claude Code, Codex, GitHub Copilot CLI, Gemini CLI and Antigravity to the public
+MCP server of [Kruseio](https://kruseio.com), the independent software consultancy of Ragnar Kruse in
+the Faroe Islands. Once you install it, your AI assistant can show you the services Kruseio offers,
+find a free slot for a free one-hour consultation and send a booking request on your behalf.
 
 The plugin contains no code. It only registers the remote server `https://kruseio.com/mcp`
-(Streamable HTTP, no sign-in), so it is the same server that ChatGPT, Claude.ai and other MCP clients
-use.
+(Streamable HTTP, no sign-in, server name `kruseio`), so it is the same server that ChatGPT, Claude.ai
+and other MCP clients use.
 
 ## Tools
 
@@ -27,33 +27,93 @@ use.
 4. A request that has not been approved expires automatically after 48 hours or when the slot
    starts, whichever comes first, and the slot becomes free again.
 
-Nothing is booked until Ragnar has confirmed it. Claude Code asks for your permission before it calls
-an MCP tool, unless you have allowed that tool in your settings. The server has no tool to cancel or
+Nothing is booked until Ragnar has confirmed it. Your AI assistant asks for your permission before it
+calls an MCP tool, unless you have allowed that tool in its settings. The server has no tool to cancel or
 change a booking; reply to the confirmation email for that.
 
 ## Install
 
-In Claude Code, add this repository as a plugin marketplace and install the plugin:
+### Claude Code
+
+Add this repository as a plugin marketplace and install the plugin:
 
 ```text
-/plugin marketplace add krusegit/kruseio-claude-plugin
+/plugin marketplace add krusegit/kruseio-ai-plugins
 /plugin install kruseio@kruseio
 ```
 
 The same works from your shell:
 
 ```sh
-claude plugin marketplace add krusegit/kruseio-claude-plugin
+claude plugin marketplace add krusegit/kruseio-ai-plugins
 claude plugin install kruseio@kruseio
 ```
 
+### Codex
+
+Add the marketplace from your shell, then install the plugin:
+
+```sh
+codex plugin marketplace add krusegit/kruseio-ai-plugins
+codex plugin add kruseio@kruseio
+```
+
+You can also install it from the plugin browser: start `codex`, enter `/plugins` and pick **Kruseio**
+in the `kruseio` marketplace. Start a new session afterwards so the tools are loaded.
+
+### GitHub Copilot CLI
+
+```sh
+copilot plugin marketplace add krusegit/kruseio-ai-plugins
+copilot plugin install kruseio@kruseio
+```
+
+In an interactive session, use `/plugin marketplace add krusegit/kruseio-ai-plugins` and
+`/plugin install kruseio@kruseio` instead.
+
+### Gemini CLI
+
+This repository is also a Gemini CLI extension:
+
+```sh
+gemini extensions install https://github.com/krusegit/kruseio-ai-plugins
+```
+
+Run `gemini extensions update kruseio` to get later versions.
+
+### Antigravity
+
+Install the plugin with the Antigravity CLI:
+
+```sh
+agy plugin install https://github.com/krusegit/kruseio-ai-plugins
+```
+
+Run `agy plugin list` to check that `kruseio` is installed and enabled.
+
 ### Without the plugin
 
-You can also add the server directly:
+Every client above can also connect to `https://kruseio.com/mcp` directly as a remote MCP server
+(Streamable HTTP, no authentication). In Claude Code, for example:
 
 ```sh
 claude mcp add --transport http kruseio https://kruseio.com/mcp
 ```
+
+[kruseio.com/ai-assistants](https://kruseio.com/ai-assistants) has the steps for each AI assistant.
+
+### Files in this repository
+
+| Client | Files |
+| --- | --- |
+| Claude Code | `.claude-plugin/marketplace.json`, `kruseio/.claude-plugin/plugin.json`, `kruseio/.mcp.json` |
+| Codex | `.agents/plugins/marketplace.json`, `kruseio/plugin.json`, `kruseio/mcp.json` |
+| Copilot CLI | `.claude-plugin/marketplace.json`, `kruseio/plugin.json`, `kruseio/mcp.json` |
+| Gemini CLI | `gemini-extension.json` |
+| Antigravity | `.antigravity-plugin/plugin.json`, `mcp_config.json` |
+
+`kruseio/plugin.json` and `kruseio/mcp.json` follow [Agent Plugins](https://agent-plugins.org) 1.0.0.
+All of the manifests register the same server, `kruseio` at `https://kruseio.com/mcp`.
 
 ## Example prompts
 
@@ -63,13 +123,14 @@ claude mcp add --transport http kruseio https://kruseio.com/mcp
 
 ## Other AI assistants
 
-The server also works in ChatGPT, Claude.ai and the Claude apps. See
+The server also works in ChatGPT, Claude.ai, the Claude apps and any other MCP client that supports
+remote servers. See
 [kruseio.com/ai-assistants](https://kruseio.com/ai-assistants) for how to connect them.
 
 ## Privacy
 
 The plugin itself collects nothing. When you send a consultation request or an application, the
-details you give Claude (such as your name, email address and message) go to kruseio.com and are used
+details you give your AI assistant (such as your name, email address and message) go to kruseio.com and are used
 only to arrange the consultation or assess the application. See the
 [privacy policy](https://kruseio.com/privacy#ai-assistants).
 
