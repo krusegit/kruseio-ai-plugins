@@ -1,6 +1,6 @@
 {
   "name": "kruseio",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Browse Kruseio's software consulting services, check consultation availability and request a free one-hour consultation with Ragnar Kruse.",
   "mcpServers": {
     "kruseio": {

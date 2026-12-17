@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kruseio",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Browse Kruseio's software consulting services, check consultation availability and request a free one-hour consultation with Ragnar Kruse, through the remote MCP server at https://kruseio.com/mcp.",
   "author": {
     "name": "Ragnar Kruse",
@@ -29,7 +29,9 @@
         "developerName": "Ragnar Kruse",
         "category": "Productivity",
         "websiteURL": "https://kruseio.com/ai-assistants",
-        "privacyPolicyURL": "https://kruseio.com/privacy#ai-assistants"
+        "privacyPolicyURL": "https://kruseio.com/privacy#ai-assistants",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
       }
     }
   }

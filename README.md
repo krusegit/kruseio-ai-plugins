@@ -114,6 +114,7 @@ claude mcp add --transport http kruseio https://kruseio.com/mcp
 
 `kruseio/plugin.json` and `kruseio/mcp.json` follow [Agent Plugins](https://agent-plugins.org) 1.0.0.
 All of the manifests register the same server, `kruseio` at `https://kruseio.com/mcp`.
+`kruseio/assets/icon.png` is the plugin icon for Claude Code, Codex and Antigravity.
 
 ## Example prompts
 

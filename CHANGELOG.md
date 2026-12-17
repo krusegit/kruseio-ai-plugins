@@ -7,6 +7,14 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-17
+
+### Added
+
+- Plugin icon (`kruseio/assets/icon.png`, 1024x1024 PNG), referenced by `icon` in
+  `kruseio/.claude-plugin/plugin.json`, `composerIcon` and `logo` in `kruseio/plugin.json` and `logo`
+  in `.antigravity-plugin/plugin.json`.
+
 ## [1.1.0] - 2026-12-17
 
 ### Added
@@ -38,7 +46,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   authentication) with the tools `list_services`, `check_availability`, `request_consultation` and
   `apply_for_position`.
 
-[Unreleased]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/krusegit/kruseio-ai-plugins/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/krusegit/kruseio-ai-plugins/releases/tag/v1.0.0
